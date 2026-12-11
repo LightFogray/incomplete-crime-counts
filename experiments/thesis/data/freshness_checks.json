@@ -1,0 +1,77 @@
+{
+ "ok": true,
+ "checks": [
+  {
+   "check": "precinct/rate_unit",
+   "got": 2.5494,
+   "want": 2.5494,
+   "ok": true
+  },
+  {
+   "check": "grid/rate_unit",
+   "got": 0.4948,
+   "want": 0.4948,
+   "ok": true
+  },
+  {
+   "check": "precinct/nb_median",
+   "got": 1.9519,
+   "want": 1.9519,
+   "ok": true
+  },
+  {
+   "check": "grid/nb_median",
+   "got": 0.3542,
+   "want": 0.3542,
+   "ok": true
+  },
+  {
+   "check": "precinct/raw",
+   "got": 5.3102,
+   "want": 5.3102,
+   "ok": true
+  },
+  {
+   "check": "grid/raw",
+   "got": 0.4383,
+   "want": 0.4383,
+   "ok": true
+  },
+  {
+   "check": "grid/p rises as rho falls",
+   "got": 0.6934,
+   "want": 0.9375,
+   "ok": true
+  },
+  {
+   "check": "grid/sign of harm matches p vs p*(lam)",
+   "got": 15,
+   "want": 15,
+   "ok": true
+  },
+  {
+   "check": "grid/inflation factor 1/p-1 shrinks as rho falls",
+   "got": 0.5456,
+   "want": 0.0782,
+   "ok": true
+  },
+  {
+   "check": "precinct/p rises as rho falls",
+   "got": 0.6934,
+   "want": 0.9375,
+   "ok": true
+  },
+  {
+   "check": "precinct/sign of harm matches p vs p*(lam)",
+   "got": 14,
+   "want": 14,
+   "ok": true
+  },
+  {
+   "check": "precinct/inflation factor 1/p-1 shrinks as rho falls",
+   "got": 0.4556,
+   "want": 0.0692,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "S1": [
+  831,
+  838,
+  [
+   "**Table 3.** Unreported mass and completeness at lag 0, primary window",
+   "(1 December 2023 to 30 November 2024).",
+   "",
+   "| Support | Units | Incidents per unit-day | $\\mu = (1-p)\\lambda$ | Realised mass | Share $Y = V$ | Share $V = 0$ |",
+   "|---|---|---|---|---|---|---|",
+   "| Precinct | 78 | 19.4 | 5.12 | 5.31 | 4.5% | 2.0% |",
+   "| Grid | 945 | 1.60 | 0.42 | 0.44 | 73% | 58% |"
+  ]
+ ],
+ "S2": [
+  1151,
+  1176,
+  [
+   "| 250 m | ladder | 2023-12 | 0 | 0.037 | 0.693 | 0.31 | 1.89 | 1.73 |",
+   "| 500 m | ladder | 2023-12 | 0 | 0.130 | 0.693 | 0.91 | 1.59 | 1.57 |",
+   "| 1000 m | ladder | 2023-12 | 0 | 0.451 | 0.693 | 2.18 | 1.10 | 1.21 |",
+   "| 2000 m | ladder | 2023-12 | 0 | 1.528 | 0.693 | 4.40 | 0.68 | 0.74 |",
+   "| 4000 m | ladder | 2023-12 | 0 | 4.752 | 0.693 | 7.81 | 0.41 | 0.43 |",
+   "| grid | New York | 2022-12 | 0 | 0.419 | 0.658 | 2.09 | 1.06 | 1.25 |",
+   "| grid | New York | 2022-12 | 7 | 0.069 | 0.941 | 0.22 | 1.63 | 1.45 |",
+   "| grid | New York | 2023-12 | 0 | 0.422 | 0.654 | 2.11 | 1.13 | 1.25 |",
+   "| grid | New York | 2023-12 | 7 | 0.070 | 0.940 | 0.23 | 1.73 | 1.45 |",
+   "| grid | New York | 2024-12 | 0 | 0.423 | 0.653 | 2.11 | 1.15 | 1.25 |",
+   "| grid | New York | 2024-12 | 7 | 0.070 | 0.940 | 0.23 | 1.71 | 1.45 |",
+   "| precinct | New York | 2022-12 | 0 | 5.081 | 0.694 | 11.55 | 0.43 | 0.42 |",
+   "| precinct | New York | 2022-12 | 7 | 0.845 | 0.948 | 7.68 | 0.85 | 0.88 |",
+   "| precinct | New York | 2023-12 | 0 | 5.120 | 0.689 | 11.64 | 0.48 | 0.42 |",
+   "| precinct | New York | 2023-12 | 7 | 0.855 | 0.947 | 7.77 | 0.89 | 0.88 |",
+   "| precinct | New York | 2024-12 | 0 | 5.132 | 0.688 | 11.66 | 0.50 | 0.42 |",
+   "| precinct | New York | 2024-12 | 7 | 0.851 | 0.947 | 7.74 | 0.88 | 0.88 |",
+   "| grid | Los Angeles | 2026 | 0 | 0.023 | 0.770 | 0.22 | 1.74 | 1.77 |",
+   "| grid | Los Angeles | 2026 | 7 | 0.005 | 0.953 | 0.04 | 1.88 | 1.74 |",
+   "| station | Los Angeles | 2026 | 0 | 1.489 | 0.770 | 17.71 | 0.54 | 0.74 |",
+   "| station | Los Angeles | 2026 | 7 | 0.306 | 0.953 | 2.35 | 1.05 | 1.33 |",
+   "",
+   "**Table 10.** Measured and computed absolute-error ratio of the division. Measured",
+   "is MAE(division)/MAE(visible counts); computed is $\\rho(\\mu, p, k)$ of Section",
+   "4.3. All 21 cells are shown, and they are the cells used for the agreement statistics below."
+  ]
+ ],
+ "S3": [
+  1243,
+  1260,
+  [
+   "**Table 11.** Paired block bootstrap of the difference in MAE, as a percentage of",
+   "the MAE of the second estimator, main window, lag 0. Brackets are 95% intervals",
+   "over 7-day time blocks. The last column repeats the interval when units are",
+   "resampled as well.",
+   "",
+   "| Support | Contrast | Difference | Time blocks | Time x unit |",
+   "|---|---|---|---|---|",
+   "| Precinct | median - raw | -63.2% | [-64.3, -62.1] | [-70.8, -56.0] |",
+   "| Precinct | division - raw | -52.0% | [-53.2, -50.8] | [-58.8, -45.4] |",
+   "| Precinct | median - division | -23.4% | [-24.6, -22.3] | [-26.6, -20.5] |",
+   "| Precinct | mean - raw | -63.0% | [-64.1, -61.7] | [-70.6, -55.6] |",
+   "| Precinct | mean - median | +0.8% | [0.4, 1.2] | [-0.3, 2.0] |",
+   "| Grid | median - raw | -19.2% | [-19.8, -18.6] | [-22.7, -15.9] |",
+   "| Grid | division - raw | +12.9% | [12.1, 13.7] | [9.8, 15.7] |",
+   "| Grid | median - division | -28.4% | [-28.9, -27.9] | [-30.0, -26.8] |",
+   "| Grid | mean - raw | -3.6% | [-4.4, -2.6] | [-7.5, 0.1] |",
+   "| Grid | mean - median | +19.4% | [18.9, 19.9] | [18.1, 20.5] |"
+  ]
+ ],
+ "S4": [
+  1287,
+  1299,
+  [
+   "**Table 12. Coverage at the decision layer by support (lag 0, one-week history,",
+   "10% of the units, mean over three windows).** The last column is the median minus",
+   "the visible count, in percentage points.",
+   "",
+   "| support | units | Visible | Mean | Median | Divide by $p$ | Gain of the median |",
+   "|---|---|---|---|---|---|---|",
+   "| 250 m | 10,545 | 0.7227 | 0.7701 | 0.7683 | 0.7022 | +4.56 |",
+   "| 500 m | 3,045 | 0.8806 | 0.9037 | 0.9028 | 0.8742 | +2.22 |",
+   "| 1000 m | 884 | 0.9596 | 0.9685 | 0.9686 | 0.9573 | +0.89 |",
+   "| 2000 m | 261 | 0.9842 | 0.9881 | 0.9884 | 0.9837 | +0.42 |",
+   "| 4000 m | 84 | 0.9962 | 0.9959 | 0.9959 | 0.9958 | -0.03 |",
+   "| precinct | 78 | 0.9718 | 0.9775 | 0.9771 | 0.9722 | +0.53 |"
+  ]
+ ],
+ "S5": [
+  1361,
+  1378,
+  [
+   "**Table 13.** The same pipeline within offence groups, main window, lag 0. Groups",
+   "are formed from the offence description by keyword. The division column uses the",
+   "city-wide share, which is why its uniform-baseline number differs from Table 2.",
+   "The computed column evaluates the risk ratio of Section 4.3 at the group's own",
+   "$\\mu$, $p$ and $k$, with $k = \\mu/(\\phi - 1)$ from the same dispersion estimate",
+   "that the median uses; it is not fitted to this split. The predicted sign column",
+   "is what that ratio implies, and it agrees with the measured sign in all six",
+   "rows.",
+   "",
+   "| Group | Support | $\\mu$ | $p$ | $k$ | Computed $\\rho$ | Predicted | Raw | Division | Median |",
+   "|---|---|---|---|---|---|---|---|---|---|",
+   "| Violent | Precinct | 0.54 | 0.845 | 3.1 | 1.10 | harmful | 0.588 | **+10.8%** | -10.2% |",
+   "| Property | Precinct | 2.65 | 0.538 | 6.7 | 0.65 | helpful | 2.792 | -22.5% | -51.4% |",
+   "| Other | Precinct | 1.93 | 0.730 | 6.6 | 0.66 | helpful | 1.930 | -25.3% | -43.9% |",
+   "| Violent | Grid | 0.05 | 0.838 | 0.3 | 1.67 | harmful | 0.050 | **+79.3%** | +0.0% |",
+   "| Property | Grid | 0.22 | 0.471 | 1.5 | 1.54 | harmful | 0.236 | +45.1% | -8.3% |",
+   "| Other | Grid | 0.16 | 0.710 | 1.0 | 1.52 | harmful | 0.160 | +53.7% | -1.7% |"
+  ]
+ ],
+ "S6": [
+  1415,
+  1432,
+  [
+   "**Table 14.** The two corrections with and without rounding to integers. Mean",
+   "absolute error per unit-day in the primary window (New York) and the 2026",
+   "evaluation window (Los Angeles); percentages are relative to the raw count. The",
+   "rounded mean is round($V + \\mu$); the median is integer by construction.",
+   "",
+   "| Support | Raw | Division | Division, rounded | Mean, rounded | Median |",
+   "|---|---|---|---|---|---|",
+   "| 250 m | 0.0394 | 0.0744 (+88.8%) | 0.0692 (+75.5%) | 0.0393 (-0.2%) | 0.0394 (-0.1%) |",
+   "| 500 m | 0.1358 | 0.2157 (+58.9%) | 0.2118 (+56.0%) | 0.1383 (+1.8%) | 0.1341 (-1.2%) |",
+   "| 1 km | 0.4675 | 0.5164 (+10.5%) | 0.5156 (+10.3%) | 0.3826 (-18.2%) | 0.3712 (-20.6%) |",
+   "| 2 km | 1.5931 | 1.0804 (-32.2%) | 1.0752 (-32.5%) | 0.8191 (-48.6%) | 0.8140 (-48.9%) |",
+   "| 4 km | 5.0222 | 2.0892 (-58.4%) | 2.0805 (-58.6%) | 1.5420 (-69.3%) | 1.5563 (-69.0%) |",
+   "| New York grid, lag 0 | 0.4383 | 0.4948 (+12.9%) | 0.4954 (+13.0%) | 0.3629 (-17.2%) | 0.3542 (-19.2%) |",
+   "| New York grid, lag 7 | 0.0742 | 0.1284 (+73.1%) | 0.0814 (+9.7%) | 0.0746 (+0.5%) | 0.0742 (0.0%) |",
+   "| New York precinct, lag 0 | 5.3102 | 2.5494 (-52.0%) | 2.5404 (-52.2%) | 1.9547 (-63.2%) | 1.9519 (-63.2%) |",
+   "| Los Angeles grid, lag 0 | 0.0249 | 0.0432 (+73.6%) | 0.0322 (+29.2%) | 0.0248 (-0.2%) | 0.0248 (-0.2%) |",
+   "| Los Angeles station, lag 0 | 1.5116 | 0.8222 (-45.6%) | 0.8078 (-46.6%) | 0.6881 (-54.5%) | 0.6847 (-54.7%) |"
+  ]
+ ]
+}

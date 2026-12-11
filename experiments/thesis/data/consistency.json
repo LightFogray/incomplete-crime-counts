@@ -1,0 +1,7 @@
+{
+  "c1_max_diff_w7_vs_l1": 0.0,
+  "c1_max_diff_w7_vs_buggy": 6.0,
+  "c2_max_abs_mae_gap": 0.0,
+  "c2_tolerance": 0.01,
+  "c2_pass": true
+}

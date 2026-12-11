@@ -1,0 +1,13 @@
+check,got,want,ok
+precinct/rate_unit,2.5494,2.5494,True
+grid/rate_unit,0.4948,0.4948,True
+precinct/nb_median,1.9519,1.9519,True
+grid/nb_median,0.3542,0.3542,True
+precinct/raw,5.3102,5.3102,True
+grid/raw,0.4383,0.4383,True
+grid/p rises as rho falls,0.6934,0.9375,True
+grid/sign of harm matches p vs p*(lam),15.0,15.0,True
+grid/inflation factor 1/p-1 shrinks as rho falls,0.5456,0.0782,True
+precinct/p rises as rho falls,0.6934,0.9375,True
+precinct/sign of harm matches p vs p*(lam),14.0,14.0,True
+precinct/inflation factor 1/p-1 shrinks as rho falls,0.4556,0.0692,True

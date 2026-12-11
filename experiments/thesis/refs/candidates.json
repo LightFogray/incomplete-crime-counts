@@ -1,0 +1,310 @@
+{
+ "reporting delay police crime records": [
+  {
+   "doi": "10.1186/s40163-025-00244-y",
+   "title": "The effect of true crime docuseries on romance fraud reporting to the police",
+   "year": 2025,
+   "venue": "Crime Science",
+   "volume": "14",
+   "issue": "1",
+   "page": null,
+   "authors": [
+    [
+     "Grant",
+     "Stephany"
+    ],
+    [
+     "Buil-Gil",
+     "David"
+    ]
+   ]
+  },
+  {
+   "doi": "10.1080/1068316x.2022.2118748",
+   "title": "Co-offending and police notification: the differential reporting of young groups to the police",
+   "year": 2022,
+   "venue": "Psychology, Crime &amp; Law",
+   "volume": "30",
+   "issue": "8",
+   "page": "799-822",
+   "authors": [
+    [
+     "Lantz",
+     "Brendan"
+    ],
+    [
+     "Wenger",
+     "Marin R."
+    ]
+   ]
+  },
+  {
+   "doi": "10.1186/s40163-024-00213-x",
+   "title": "Exploring police attitudes on victims’ delayed reporting and victim blame in technology-facilitated IPV",
+   "year": 2024,
+   "venue": "Crime Science",
+   "volume": "13",
+   "issue": "1",
+   "page": null,
+   "authors": [
+    [
+     "Chatzisymeonidis",
+     "Stavros"
+    ],
+    [
+     "Pina",
+     "Afroditi"
+    ]
+   ]
+  },
+  {
+   "doi": "10.1186/s40163-024-00231-9",
+   "title": "Crime reporting and victim satisfaction with the police: a large-scale study among victims of crime in the Netherlands",
+   "year": 2024,
+   "venue": "Crime Science",
+   "volume": "13",
+   "issue": "1",
+   "page": null,
+   "authors": [
+    [
+     "Jansen",
+     "Roselle P."
+    ],
+    [
+     "Ruiter",
+     "Stijn"
+    ],
+    [
+     "van Steden",
+     "Ronald"
+    ]
+   ]
+  },
+  {
+   "doi": "10.1177/00111287241295662",
+   "title": "Exploring Police Reporting Among Victimized U.S. Nomads",
+   "year": 2024,
+   "venue": "Crime &amp; Delinquency",
+   "volume": "71",
+   "issue": "12",
+   "page": "3837-3867",
+   "authors": [
+    [
+     "Whaley",
+     "Rachel Bridges"
+    ],
+    [
+     "Abbott",
+     "Jessica"
+    ]
+   ]
+  },
+  {
+   "doi": "10.21428/cb6ab371.6e3592ed",
+   "title": "Evidence of the Effect of Police Violence on Citizen Crime Reporting",
+   "year": 2020,
+   "venue": "CrimRxiv",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "authors": [
+    [
+     "Desmond",
+     "Matthew"
+    ],
+    [
+     "Papachristos",
+     "Andrew V."
+    ],
+    [
+     "Kirk",
+     "David S."
+    ]
+   ]
+  },
+  {
+   "doi": "10.1080/15614263.2019.1570849",
+   "title": "Legitimacy invariance and campus crime: the impact of campus police legitimacy in different reporting contexts",
+   "year": 2019,
+   "venue": "Police Practice and Research",
+   "volume": "21",
+   "issue": "3",
+   "page": "297-312",
+   "authors": [
+    [
+     "Aiello",
+     "Michael F."
+    ]
+   ]
+  },
+  {
+   "doi": "10.1176/appi.pn.2022.10.10.26",
+   "title": "California Reporting Project Seeks Records of Injury, Death in Police Encounters",
+   "year": 2022,
+   "venue": "Psychiatric News",
+   "volume": "57",
+   "issue": "10",
+   "page": null,
+   "authors": [
+    [
+     "Moran",
+     "Mark"
+    ]
+   ]
+  }
+ ],
+ "crime nowcasting real time": [
+  {
+   "doi": "10.2139/ssrn.3535831",
+   "title": "Nowcasting in Real Time Using Popularity Priors",
+   "year": 2020,
+   "venue": "SSRN Electronic Journal",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "authors": [
+    [
+     "Monokroussos",
+     "George"
+    ],
+    [
+     "Zhao",
+     "Yongchen"
+    ]
+   ]
+  },
+  {
+   "doi": "10.32609/0042-8736-2026-9-116-143",
+   "title": "Models for real-time nowcasting and forecasting of GDP components by expenditure",
+   "year": 2026,
+   "venue": "Voprosy Ekonomiki",
+   "volume": null,
+   "issue": "9",
+   "page": "116-143",
+   "authors": [
+    [
+     "Fokin",
+     "N D."
+    ]
+   ]
+  },
+  {
+   "doi": "10.47260/amae/1232",
+   "title": "Nowcasting the GDP in Taiwan and the Real-Time Tourism Data",
+   "year": 2022,
+   "venue": "Advances in Management and Applied Economics",
+   "volume": null,
+   "issue": null,
+   "page": "17-48",
+   "authors": [
+    [
+     "Ting",
+     "Chien-jung"
+    ],
+    [
+     "Hsiao",
+     "Yi-Long"
+    ]
+   ]
+  },
+  {
+   "doi": "10.1016/j.ijforecast.2024.05.003",
+   "title": "Asymmetric uncertainty: Nowcasting using skewness in real-time data",
+   "year": 2025,
+   "venue": "International Journal of Forecasting",
+   "volume": "41",
+   "issue": "1",
+   "page": "229-250",
+   "authors": [
+    [
+     "Labonne",
+     "Paul"
+    ]
+   ]
+  },
+  {
+   "doi": "10.1016/j.ijforecast.2020.03.004",
+   "title": "Nowcasting in real time using popularity priors",
+   "year": 2020,
+   "venue": "International Journal of Forecasting",
+   "volume": "36",
+   "issue": "3",
+   "page": "1173-1180",
+   "authors": [
+    [
+     "Monokroussos",
+     "George"
+    ],
+    [
+     "Zhao",
+     "Yongchen"
+    ]
+   ]
+  },
+  {
+   "doi": "10.5089/9781513521121.001",
+   "title": "Big Data on Vessel Traffic: Nowcasting Trade Flows in Real Time",
+   "year": 2019,
+   "venue": "IMF Working Papers",
+   "volume": "2019",
+   "issue": "275",
+   "page": "1",
+   "authors": [
+    [
+     "Arslanalp",
+     "Serkan"
+    ],
+    [
+     "Marini",
+     "Marco"
+    ],
+    [
+     "Tumbarello",
+     "Patrizia"
+    ]
+   ]
+  },
+  {
+   "doi": "10.1016/j.jeconom.2025.106090",
+   "title": "Time-varying parameter MIDAS models: Application to nowcasting US Real GDP",
+   "year": 2025,
+   "venue": "Journal of Econometrics",
+   "volume": null,
+   "issue": null,
+   "page": "106090",
+   "authors": [
+    [
+     "Chan",
+     "Joshua C.C."
+    ],
+    [
+     "Poon",
+     "Aubrey"
+    ],
+    [
+     "Zhu",
+     "Dan"
+    ]
+   ]
+  },
+  {
+   "doi": "10.2139/ssrn.3702412",
+   "title": "Lawrence R. Klein’s Principles in Modeling and Contributions in Nowcasting, Real-Time Forecasting, and Machine Learning",
+   "year": 2020,
+   "venue": "SSRN Electronic Journal",
+   "volume": null,
+   "issue": null,
+   "page": null,
+   "authors": [
+    [
+     "Mariano",
+     "Roberto S."
+    ],
+    [
+     "Ozmucur",
+     "Suleyman"
+    ]
+   ]
+  }
+ ]
+}

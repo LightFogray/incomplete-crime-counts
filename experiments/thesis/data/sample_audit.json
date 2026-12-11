@@ -1,0 +1,21 @@
+{
+  "rows_raw": 3569389,
+  "rows_before_2019": 18523,
+  "rows_negative_delay": 13,
+  "rows_triangle": 3550853,
+  "rows_beyond_30_days": 143027,
+  "share_beyond_30_days": 0.04027961732011998,
+  "rows_no_coordinates": 28,
+  "rows_over_30_days": 143026,
+  "rows_estimation": 3407799,
+  "share_k0": 0.6706019652179349,
+  "share_k1": 0.8147647903193965,
+  "share_k3": 0.8710746403751437,
+  "share_k7": 0.9113458090211,
+  "share_k30": 0.95972038267988,
+  "rows_with_coordinates": 3569361,
+  "distinct_coordinates": 154377,
+  "share_records_sharing_a_coordinate": 0.9936181854399149,
+  "max_records_at_one_coordinate": 8625,
+  "median_repeats_among_shared": 9.0
+}

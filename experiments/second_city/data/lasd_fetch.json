@@ -1,0 +1,24 @@
+{
+ "rows": 106291,
+ "columns": [
+  "INCIDENT_DATE",
+  "INCIDENT_REPORTED_DATE",
+  "CATEGORY",
+  "STAT_DESC",
+  "UNIT_NAME",
+  "REPORTING_DISTRICT",
+  "LONGITUDE",
+  "LATITUDE",
+  "INCIDENT_ID",
+  "delay_days"
+ ],
+ "first_incident": "1990-01-01 13:30:00",
+ "last_incident": "2026-11-07 23:20:00",
+ "first_report": "2026-01-01 00:00:00",
+ "last_report": "2026-11-07 00:00:00",
+ "stations": 53,
+ "delay_median": 0.0,
+ "share_same_day": 0.7362429556594632,
+ "share_negative": 0.001016078501472373,
+ "share_gt30": 0.039824632377153286
+}
